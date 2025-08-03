@@ -37,5 +37,4 @@ QuickBolt is a powerful and minimal online code editor inspired by [bolt.new](ht
 
 ---
 
-## 📁 Folder Structure
 
